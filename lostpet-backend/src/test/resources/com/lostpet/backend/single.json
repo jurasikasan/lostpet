@@ -1,0 +1,11 @@
+{
+  "id": 99,
+  "lat": 123.45,
+  "lon": 34.111,
+  "origin": "+35912345678",
+  "status": "CLOSED",
+  "resolution": "wrong request",
+  "data": "Sirko, pes, hcihua-hua",
+  "created_at": "2024-11-27 16:35:10",
+  "closed_at": "2024-11-27 16:45:10"
+}

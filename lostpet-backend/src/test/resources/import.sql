@@ -1,0 +1,4 @@
+INSERT INTO account(ID, USERNAME, PASSWORD) VALUES (3, 'sarah1', '$2a$10$M.T3v9NKGXZ5mai5106vqOBCJo7O.H6bTCE5nw3T1MC72Y3lUhERW');
+INSERT INTO request(ID, LAT, LON, ORIGIN, STATUS, RESOLUTION, DATA, created_at, closed_at) VALUES (99, 123.45, 34.111, '+35912345678', 'CLOSED', 'wrong request', 'Sirko, pes, hcihua-hua', '2024-11-27 16:35:10', '2024-11-27 16:45:10' );
+INSERT INTO request(ID, LAT, LON, ORIGIN, STATUS, RESOLUTION, DATA, created_at, closed_at) VALUES (100, 456.78, 56.78, 'facebook link', 'FOUND', 'rescued', 'Murzik, kit, rudij', '2024-11-27 15:35:10', '2024-11-30 16:45:10' );
+INSERT INTO request(ID, LAT, LON, ORIGIN, STATUS, RESOLUTION, DATA, created_at, closed_at) VALUES (101, 11.12, 9.10, 'viber group', 'FOUND', 'dead', 'unknown type of animal', '2021-11-27 16:35:10', '2021-11-27 16:45:10' );

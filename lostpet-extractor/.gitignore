@@ -1,0 +1,8 @@
+.idea
+config.json
+sync.sh
+.venv
+models/*models/
+*.pyc
+__pycache__/
+.venv/

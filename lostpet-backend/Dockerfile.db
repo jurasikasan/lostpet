@@ -1,0 +1,22 @@
+FROM postgres:15.1
+
+# Set noninteractive mode to avoid prompts
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Install dependencies and extensions
+RUN apt-get update && apt-get install -y \
+    postgis postgresql-15-postgis-3 \
+    postgresql-15-postgis-3-scripts \
+    postgresql-15-pgvector \
+    && rm -rf /var/lib/apt/lists/* \
+
+# RUN #echo "shared_preload_libraries = 'vector'" >> /var/lib/postgresql/data/postgresql.conf
+
+# Ensure the database initializes with the extensions
+#COPY init-db.sql /docker-entrypoint-initdb.d/
+
+# Reset DEBIAN_FRONTEND to avoid issues
+ENV DEBIAN_FRONTEND=dialog
+
+# Set work directory
+WORKDIR /var/lib/postgresql

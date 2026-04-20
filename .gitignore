@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Java build artifacts
+**/build/
+**/.gradle/
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+
+# ML models (large binary files — run get_model.sh to download)
+**/models/
+
+# Node
+**/node_modules/
+**/npm-debug.log*
+
+# IDE
+**/.idea/
+**/*.iml
+**/.vscode/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store

@@ -1,0 +1,383 @@
+:root {
+    --brown: #f2d1a8;
+    --grey: #ebebeb;
+    --grassGreen: #669b7c;
+    --darkGreen: #557669;
+}
+
+.App {
+    text-align: center;
+}
+
+.App-logo {
+    height: 40vmin;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .App-logo {
+        animation: App-logo-spin infinite 20s linear;
+    }
+}
+
+.App-header {
+    background-color: #282c34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(10px + 2vmin);
+    color: white;
+}
+
+.App-link {
+    color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.pagination {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.active {
+}
+
+.page-item {
+    list-style: none;
+    height: 31.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.leaflet-container {
+    height: 100vh;
+    width: 100%;
+}
+
+body {
+    background: var(--grey);
+}
+
+.btn.mainBtn {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--brown);
+    border: 2px solid var(--darkGreen);
+    color: var(--darkGreen);
+    font-weight: bold;
+    padding: 6px 25px;
+}
+
+.btn.mainBtn:hover {
+    background: var(--darkGreen);
+    color: var(--brown);
+}
+
+.mainContent {
+    font-family: sans-serif;
+}
+
+.mainContent .container {
+    padding: 0;
+}
+
+.logoline {
+    display: flex;
+    color: var(--brown);
+    align-items: center;
+    background: var(--grassGreen);
+    border-bottom: 2px solid var(--darkGreen);
+    padding: 10px 20px;
+}
+
+.logo {
+    display: flex;
+    color: var(--brown);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo i {
+    color: var(--darkGreen);
+}
+
+.logoImg {
+    width: 45px;
+    height: 45px;
+    background-image: url(../public/lostpetLogo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.userName {
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.btn.logoutBtn {
+    background: var(--brown);
+    color: var(--darkGreen);
+}
+
+.btn.logoutBtn:hover {
+    background: var(--darkGreen);
+    color: var(--brown);
+    border-color: var(--brown);
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border-bottom: 2px solid var(--darkGreen);
+    background: var(--brown);
+}
+
+.menu .btn {
+    background: transparent;
+    border: none;
+    font-weight: bold;
+    border-right: 2px solid var(--darkGreen);
+    border-radius: 0;
+    color: var(--grassGreen);
+    font-size: 16px;
+    flex: 1;
+    white-space: nowrap;
+}
+
+.menu .btn:last-child {
+    border: none;
+}
+
+.stuffMenu, .generalMenu {
+    display: flex;
+    padding: 5px 0;
+}
+
+.stuffMenu {
+    border-bottom: 2px solid var(--darkGreen);
+}
+
+.header .menu .btn:hover,
+.header .menu .btn:active,
+.header .menu .btn:first-child:active {
+    background: transparent;
+    color: var(--darkGreen);
+    border-color: var(--darkGreen);
+}
+
+.cameraWrapper {
+    position: relative;
+}
+
+.cameraWrapper .buttonsBlock {
+    display: flex;
+    width: 100%;
+    position: absolute;
+    bottom: 10px;
+    justify-content: center;
+}
+
+.cameraWrapper .buttonsBlock .btn {
+    background: var(--grassGreen);
+    color: var(--brown);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+}
+
+.switchCameraBtn {
+    position: absolute;
+    right: 10px;
+}
+
+.sendPhotoFormWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sendPhotoFormWrapper img {
+    width: 50%;
+}
+
+.anotherPhoto {
+    margin: 10px;
+}
+
+.pageTitle {
+    color: var(--darkGreen);
+    padding: 10px;
+    text-align: center;
+}
+
+.form-label {
+    color: var(--darkGreen);
+}
+
+form .form-control {
+    background-color: white;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+form .mainBtn {
+    margin: 0 auto;
+}
+
+.loginView {
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginView .header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.loginForm {
+    width: 90%;
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid var(--darkGreen);
+    border-radius: 20px;
+    max-width: 500px;
+}
+
+.loginForm .mainBtn {
+    display: block;
+    margin: 0 auto;
+}
+
+.loginForm .btn-link, .loginForm .btn-link:hover, .loginForm .btn-link:active {
+    display: block;
+    margin: 0 auto;
+    color: var(--darkGreen);
+}
+
+.datepicker {
+    margin-bottom: 10px;
+}
+
+.cardList {
+    margin-bottom: 10px;
+}
+
+.cardList .card {
+    background: var(--brown);
+}
+
+.card button {
+    margin: 0 auto;
+}
+
+.cardImage {
+    width: 300px;
+    height: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.cardImage img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.modal-content .cardImage {
+    width: 100%;
+    height: 400px;
+}
+
+.modal-content .cardList .cardImage {
+    height: 300px;
+}
+
+.modal-content .cardList .col {
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+.card-body p {
+    margin-bottom: 5px;
+}
+
+.cardDate {
+    text-align: center;
+}
+
+.cardCoords {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cardLink {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.carousel-item.active {
+    background-color: transparent;
+}
+
+@media only screen and (min-width: 1200px) {
+    .logoline {
+        padding: 10px 60px;
+    }
+
+    .menu {
+        padding: 0 60px;
+        flex-direction: row;
+        white-space: nowrap;
+    }
+
+    .stuffMenu {
+        border: none;
+    }
+    
+    .menu .btn:last-child {
+        border-right: 2px solid var(--darkGreen);
+    }
+
+    .cameraView {
+        width: 500px;
+        margin: 10px auto 0;
+    }
+
+    .modal-content .cardImage {
+        width: 50%;
+        height: 600px;
+        margin: 0 auto;
+    }
+
+    .modal-content .cardList .cardImage {
+        width: 100%;;
+        height: 300px;
+    }
+}
